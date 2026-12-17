@@ -115,6 +115,7 @@ and also has SVG-to-canvas (and canvas-to-SVG) parser
 - [zrender](https://github.com/ecomfe/zrender) - A lightweight canvas library which providing 2d draw for Apache ECharts (incubating)
 
 ### For other purposes, but still use canvas
+- [RageLayer](https://github.com/ParthJadhav/RageLayer) - Canvas overlay for reversible destruction effects on existing web pages.
 - [React Canvas](https://github.com/Flipboard/react-canvas) - High performance <canvas> rendering for React components.
 
 
