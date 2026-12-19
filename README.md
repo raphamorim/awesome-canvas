@@ -115,6 +115,7 @@ and also has SVG-to-canvas (and canvas-to-SVG) parser
 - [zrender](https://github.com/ecomfe/zrender) - A lightweight canvas library which providing 2d draw for Apache ECharts (incubating)
 
 ### For other purposes, but still use canvas
+- [fast-gif89a-lut](https://github.com/localhost-7890/fast-gif89a-lut) - Zero-dependency TypeScript library that encodes HTML5 Canvas ImageData frames into animated GIF89a files using a 5-bit RGB lookup table.
 - [React Canvas](https://github.com/Flipboard/react-canvas) - High performance <canvas> rendering for React components.
 
 
