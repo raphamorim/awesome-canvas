@@ -115,6 +115,7 @@ and also has SVG-to-canvas (and canvas-to-SVG) parser
 - [zrender](https://github.com/ecomfe/zrender) - A lightweight canvas library which providing 2d draw for Apache ECharts (incubating)
 
 ### For other purposes, but still use canvas
+- [fit-to-kb](https://github.com/wangds9299-debug/fit-to-kb) - Compress an image in the browser to fit a target file size (e.g. under 500 KB) at the highest quality that still fits, using canvas. Zero dependencies.
 - [React Canvas](https://github.com/Flipboard/react-canvas) - High performance <canvas> rendering for React components.
 
 
