@@ -115,6 +115,7 @@ and also has SVG-to-canvas (and canvas-to-SVG) parser
 - [zrender](https://github.com/ecomfe/zrender) - A lightweight canvas library which providing 2d draw for Apache ECharts (incubating)
 
 ### For other purposes, but still use canvas
+- [png-phys-300dpi-and-base36-codec](https://github.com/yingjieapple2026-tech/png-phys-300dpi-and-base36-codec) - Zero-dependency utility that splices a 21-byte 300 DPI PNG pHYs chunk after IHDR for canvas.toBlob exports.
 - [React Canvas](https://github.com/Flipboard/react-canvas) - High performance <canvas> rendering for React components.
 
 
