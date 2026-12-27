@@ -53,6 +53,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/r
 * [Liquid Particles](http://spielzeugz.de/html5/liquid-particles.html) • A good example about Liquid Particles.
 * [LucidChart](http://www.lucidchart.com/documents/demo) • A complete tool to draw diagrams and other geometric forms, made in canvas.
 * [L-System Turtle Fractal Renderer](http://www.kevs3d.co.uk/dev/lsystems/) • A example about fractal renderer using canvas.
+* [Laminated Windshield & Ceramic Shatter Lab](https://yhlzluo.github.io/laminated-windshield-shatter-demo/) [[show me the code](https://github.com/yhlzluo/laminated-windshield-shatter-demo)] — Procedural laminated safety-glass spiderweb cracks, bouncing porcelain shards, and zero-asset Web Audio impact SFX.
 * [Matrix Animation](https://matrix.dotglitch.dev/) [[show me the code](https://github.com/knackstedt/matrix-animation)] • A Matrix Rain animation using canvas.
 * [Motion Graphic Typeface](http://codepen.io/ara_node/full/nuJCG/) [[show me the code](http://codepen.io/ara_node/pen/nuJCG)] • A example about typeface animation.
 * [Neatnait Canvas Rain](http://cssdeck.com/labs/full/neatnait-canvas-rain) [[show me the code](http://cssdeck.com/labs/neatnait-canvas-rain)] • A reference to create rain particles.
