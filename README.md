@@ -115,6 +115,7 @@ and also has SVG-to-canvas (and canvas-to-SVG) parser
 - [zrender](https://github.com/ecomfe/zrender) - A lightweight canvas library which providing 2d draw for Apache ECharts (incubating)
 
 ### For other purposes, but still use canvas
+- [canvas-text-fit](https://github.com/hongcsd/canvas-text-fit) - Zero-dependency HTML5 Canvas 2D text wrapping and auto-fit bounding-box layout engine with deterministic non-DOM width estimation.
 - [React Canvas](https://github.com/Flipboard/react-canvas) - High performance <canvas> rendering for React components.
 
 
